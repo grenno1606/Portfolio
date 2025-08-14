@@ -16,3 +16,11 @@
     padding-inline: 40px;
   }
 }
+
+@media (min-width: $breakpoint-lg) {
+  .container {
+    padding-inline: 0;
+    max-width: 1024px;
+    margin: 0 auto;
+  }
+}

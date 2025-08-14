@@ -12,12 +12,89 @@
   &__button {
     margin-inline: auto;
   }
+
+  &__group {
+    display: none;
+  }
 }
 
 @media (min-width: $breakpoint-md) {
   .about-me {
     &__description {
       font-size: 20px;
+    }
+  }
+}
+
+@media (min-width: $breakpoint-lg) {
+  .about-me {
+    &__wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    &__description {
+      text-align: start;
+    }
+
+    &__button {
+      margin-left: 0;
+    }
+
+    &__right {
+      max-width: 352px;
+      padding-left: 32px;
+      justify-content: flex-end;
+      padding-bottom: 40px;
+    }
+
+    &__group {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      opacity: 0.7;
+    }
+
+    &__item {
+      border-radius: 9999px;
+      height: 12px;
+      background-color: $blue;
+
+      &:nth-child(1) {
+        width: 192px;
+      }
+
+      &:nth-child(2),
+      &:nth-child(8),
+      &:nth-child(9) {
+        width: 128px;
+        background-color: $gray;
+      }
+
+      &:nth-child(3),
+      &:nth-child(6),
+      &:nth-child(10) {
+        width: 80px;
+      }
+
+      &:nth-child(4),
+      &:nth-child(11) {
+        width: 112px;
+      }
+
+      &:nth-child(5),
+      &:nth-child(12) {
+        width: 56px;
+        background-color: $gray;
+      }
+
+      &:nth-child(7) {
+        width: 128px;
+      }
     }
   }
 }
