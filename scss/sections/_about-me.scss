@@ -1,0 +1,15 @@
+.about-me {
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__description {
+    text-align: center;
+  }
+
+  &__button {
+    margin-inline: auto;
+  }
+}

@@ -1,0 +1,12 @@
+.section-title {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 700;
+  text-align: center;
+  padding-bottom: 48px;
+
+  &--highlight {
+    color: $blue;
+    margin-right: 8px;
+  }
+}

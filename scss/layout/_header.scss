@@ -1,0 +1,22 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 24px;
+  background-color: $white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 112px;
+
+  &__logo {
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 36px;
+
+    &--highlight {
+      color: $blue;
+    }
+  }
+}

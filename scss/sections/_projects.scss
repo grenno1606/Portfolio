@@ -1,0 +1,12 @@
+.projects {
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+  }
+
+  &__button {
+    margin-top: 56px;
+    margin-inline: auto;
+  }
+}

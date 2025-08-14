@@ -9,7 +9,108 @@
 </head>
 
 <body>
-  <h1>hello</h1>
+  <header class="header">
+    <p class="header__logo">DG<span class="header__logo--highlight">.</span></p>
+    <div class="header__icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu">
+        <line x1="4" x2="20" y1="12" y2="12"></line>
+        <line x1="4" x2="20" y1="6" y2="6"></line>
+        <line x1="4" x2="20" y1="18" y2="18"></line>
+      </svg>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="home">
+      <p class="home__title">Daniel Grazziotti.</p>
+      <p class="home__subtitle">Desenvolvedor <span class="home__subtitle--highlight">Full-stack</span></p>
+      <button class="home__button button button--primary">dainielgrazziontti99@gmail.com</button>
+    </section>
+
+    <section class="about-me section">
+      <p class="section-title"><span class="section-title--highlight">//</span>Sobre mim</p>
+      <div class="about-me__content">
+        <p class="about-me__description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas assumenda porro ea quod dolor nihil aperiam facere sequi tempore veniam.</p>
+        <p class="about-me__description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, adipisci?</p>
+        <button class="about-me__button button button--ghost button--blue">Contate-me
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-right">
+            <path d="M18 8L22 12L18 16"></path>
+            <path d="M2 12H22"></path>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <section class="section projects">
+      <p class="section-title"><span class="section-title--highlight">//</span>Projetos</p>
+      <div class="projects__list">
+        <div class="project-card">
+          <img class="project-card__image" src="https://grazziotti-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fi.ibb.co%2Fb69XhBD%2FScreenshot-2023-07-11-at-22-26-22-REST-Countries-API.png&w=1080&q=75" alt="">
+          <p class="project-card__title">Countries App</p>
+          <p class="project-card__description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia consequuntur id natus nostrum tempore sequi delectus consequatur rem asperiores! Voluptatibus?</p>
+          <ul class="project-card__list">
+            <li class="project-card__tag tag">react</li>
+            <li class="project-card__tag tag">typescript</li>
+            <li class="project-card__tag tag">styled-components</li>
+            <li class="project-card__tag tag">axios</li>
+            <li class="project-card__tag tag">api</li>
+          </ul>
+        </div>
+        <div class="project-card">
+          <img class="project-card__image" src="https://grazziotti-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fi.ibb.co%2Fb69XhBD%2FScreenshot-2023-07-11-at-22-26-22-REST-Countries-API.png&w=1080&q=75" alt="">
+          <p class="project-card__title">Countries App</p>
+          <p class="project-card__description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia consequuntur id natus nostrum tempore sequi delectus consequatur rem asperiores! Voluptatibus?</p>
+          <ul class="project-card__list">
+            <li class="project-card__tag tag">react</li>
+            <li class="project-card__tag tag">typescript</li>
+            <li class="project-card__tag tag">styled-components</li>
+            <li class="project-card__tag tag">axios</li>
+            <li class="project-card__tag tag">api</li>
+          </ul>
+        </div>
+      </div>
+      <button class="projects__button button button--ghost">Mostrar Mais
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=" transition-transform">
+          <path d="M8 18L12 22L16 18"></path>
+          <path d="M12 2V22"></path>
+        </svg>
+      </button>
+    </section>
+
+    <section class="section skills">
+      <p class="section-title"><span class="section-title--highlight">//</span>Habilidades</p>
+      <div class="skills__list">
+        <div class="tag-skill"><img class="tag-skill__image" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">HTML</div>
+        <div class="tag-skill"><img class="tag-skill__image" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">HTML</div>
+        <div class="tag-skill"><img class="tag-skill__image" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">HTML</div>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <p class="section-title"><span class="section-title--highlight">//</span>Contato</p>
+      <div class="contact__content">
+        <p class="contact__description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis quidem voluptates aliquid debitis voluptas suscipit at a voluptatibus. Asperiores, quidem?</p>
+        <button class="contact__button button button--primary">danielgrazziotti99@gmail.com</button>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p class="footer__copyright">© 2023 / Daniel Grazziotti</p>
+    <div class="footer__social">
+      <div class="footer__icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+          <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+          <path d="M9 18c-4.51 2-5-2-7-2"></path>
+        </svg>
+      </div>
+
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+        <rect width="4" height="12" x="2" y="9"></rect>
+        <circle cx="4" cy="4" r="2"></circle>
+      </svg>
+    </div>
+  </footer>
 </body>
 
 </html>
