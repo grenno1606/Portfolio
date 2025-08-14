@@ -13,3 +13,11 @@
     margin-inline: auto;
   }
 }
+
+@media (min-width: $breakpoint-md) {
+  .about-me {
+    &__description {
+      font-size: 20px;
+    }
+  }
+}

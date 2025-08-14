@@ -6,3 +6,13 @@
 .section {
   padding: 64px 0;
 }
+
+.display-none {
+  display: none;
+}
+
+@media (min-width: $breakpoint-md) {
+  .container {
+    padding-inline: 40px;
+  }
+}

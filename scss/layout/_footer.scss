@@ -13,4 +13,18 @@
     gap: 16px;
     align-items: center;
   }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (min-width: $breakpoint-md) {
+  .footer {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-inline: 40px;
+  }
 }

@@ -11,6 +11,26 @@
 <body>
   <header class="header">
     <p class="header__logo">DG<span class="header__logo--highlight">.</span></p>
+    <nav class="header__list">
+      <a class="header__link" href="">Inicio</a>
+      <a class="header__link" href="">Sobre mim</a>
+      <a class="header__link" href="">Projetos</a>
+      <a class="header__link" href="">Habilidades</a>
+      <a class="header__link" href="">Contato</a>
+    </nav>
+    <div class="header__toggle">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2"></path>
+        <path d="M12 20v2"></path>
+        <path d="m4.93 4.93 1.41 1.41"></path>
+        <path d="m17.66 17.66 1.41 1.41"></path>
+        <path d="M2 12h2"></path>
+        <path d="M20 12h2"></path>
+        <path d="m6.34 17.66-1.41 1.41"></path>
+        <path d="m19.07 4.93-1.41 1.41"></path>
+      </svg>
+    </div>
     <div class="header__icon">
       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu">
         <line x1="4" x2="20" y1="12" y2="12"></line>
@@ -22,9 +42,14 @@
 
   <main class="container">
     <section class="home">
-      <p class="home__title">Daniel Grazziotti.</p>
+      <p class="home__title">Daniel Grazziotti<span class="home__title--highlight">.</span></p>
       <p class="home__subtitle">Desenvolvedor <span class="home__subtitle--highlight">Full-stack</span></p>
-      <button class="home__button button button--primary">dainielgrazziontti99@gmail.com</button>
+      <button class="home__button button button--primary">
+        <div class="button--icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sm:hidden">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg></div> danielgrazziotti99@gmail.com
+      </button>
     </section>
 
     <section class="about-me section">
@@ -44,6 +69,30 @@
     <section class="section projects">
       <p class="section-title"><span class="section-title--highlight">//</span>Projetos</p>
       <div class="projects__list">
+        <div class="project-card">
+          <img class="project-card__image" src="https://grazziotti-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fi.ibb.co%2Fb69XhBD%2FScreenshot-2023-07-11-at-22-26-22-REST-Countries-API.png&w=1080&q=75" alt="">
+          <p class="project-card__title">Countries App</p>
+          <p class="project-card__description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia consequuntur id natus nostrum tempore sequi delectus consequatur rem asperiores! Voluptatibus?</p>
+          <ul class="project-card__list">
+            <li class="project-card__tag tag">react</li>
+            <li class="project-card__tag tag">typescript</li>
+            <li class="project-card__tag tag">styled-components</li>
+            <li class="project-card__tag tag">axios</li>
+            <li class="project-card__tag tag">api</li>
+          </ul>
+        </div>
+        <div class="project-card">
+          <img class="project-card__image" src="https://grazziotti-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fi.ibb.co%2Fb69XhBD%2FScreenshot-2023-07-11-at-22-26-22-REST-Countries-API.png&w=1080&q=75" alt="">
+          <p class="project-card__title">Countries App</p>
+          <p class="project-card__description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia consequuntur id natus nostrum tempore sequi delectus consequatur rem asperiores! Voluptatibus?</p>
+          <ul class="project-card__list">
+            <li class="project-card__tag tag">react</li>
+            <li class="project-card__tag tag">typescript</li>
+            <li class="project-card__tag tag">styled-components</li>
+            <li class="project-card__tag tag">axios</li>
+            <li class="project-card__tag tag">api</li>
+          </ul>
+        </div>
         <div class="project-card">
           <img class="project-card__image" src="https://grazziotti-portfolio.vercel.app/_next/image?url=https%3A%2F%2Fi.ibb.co%2Fb69XhBD%2FScreenshot-2023-07-11-at-22-26-22-REST-Countries-API.png&w=1080&q=75" alt="">
           <p class="project-card__title">Countries App</p>
@@ -90,10 +139,18 @@
       <p class="section-title"><span class="section-title--highlight">//</span>Contato</p>
       <div class="contact__content">
         <p class="contact__description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis quidem voluptates aliquid debitis voluptas suscipit at a voluptatibus. Asperiores, quidem?</p>
-        <button class="contact__button button button--primary">danielgrazziotti99@gmail.com</button>
+        <button class="contact__button button button--primary">
+          <div class="button--icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sm:hidden">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </div> danielgrazziotti99@gmail.com
+        </button>
       </div>
     </section>
   </main>
+
   <footer class="footer">
     <p class="footer__copyright">© 2023 / Daniel Grazziotti</p>
     <div class="footer__social">

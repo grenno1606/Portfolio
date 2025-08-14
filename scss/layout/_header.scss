@@ -10,6 +10,14 @@
   right: 0;
   height: 112px;
 
+  &__list {
+    display: none;
+  }
+
+  &__toggle {
+    display: none;
+  }
+
   &__logo {
     font-weight: 700;
     font-size: 30px;
@@ -17,6 +25,28 @@
 
     &--highlight {
       color: $blue;
+    }
+  }
+}
+
+@media (min-width: $breakpoint-md) {
+  .header {
+    padding-inline: 40px;
+
+    &__list {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    &__toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    &__icon {
+      display: none;
     }
   }
 }

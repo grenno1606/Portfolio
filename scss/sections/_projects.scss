@@ -10,3 +10,16 @@
     margin-inline: auto;
   }
 }
+
+@media (min-width: $breakpoint-md) {
+  .projects {
+    &__list {
+      flex-direction: row;
+      flex-wrap: wrap;
+
+      & > * {
+        width: calc((100% - 64px) / 2);
+      }
+    }
+  }
+}

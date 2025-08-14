@@ -10,3 +10,10 @@
     margin-right: 8px;
   }
 }
+
+@media (min-width: $breakpoint-md) {
+  .section-title {
+    font-size: 36px;
+    line-height: 40px;
+  }
+}

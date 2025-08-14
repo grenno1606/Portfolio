@@ -11,6 +11,11 @@
     line-height: 1;
     font-weight: 700;
     text-align: center;
+
+    &--highlight {
+      color: $blue;
+      font-weight: 700;
+    }
   }
 
   &__subtitle {
@@ -26,5 +31,22 @@
 
   &__button {
     margin-top: 16px;
+    &--icon {
+      display: none;
+    }
+  }
+}
+
+@media (min-width: $breakpoint-md) {
+  .home {
+    &__title {
+      font-size: 72px;
+      line-height: 1;
+    }
+
+    &__subtitle {
+      font-size: 36px;
+      line-height: 40px;
+    }
   }
 }
