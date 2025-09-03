@@ -10,3 +10,7 @@ body {
 li {
   text-decoration: none;
 }
+
+body.dark-theme {
+  color: $background-white;
+}

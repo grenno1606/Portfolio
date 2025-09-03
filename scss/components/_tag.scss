@@ -23,3 +23,9 @@
     height: 32px;
   }
 }
+
+body.dark-theme {
+  .tag-skill {
+    background-color: $bg-dark;
+  }
+}

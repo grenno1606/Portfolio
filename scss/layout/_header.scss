@@ -5,6 +5,7 @@
   padding-inline: 24px;
   background-color: $white;
   position: fixed;
+  z-index: 30;
   top: 0;
   left: 0;
   right: 0;
@@ -29,6 +30,12 @@
   }
 }
 
+body.dark-theme {
+  .header {
+    background-color: $bg-dark;
+  }
+}
+
 @media (min-width: $breakpoint-md) {
   .header {
     padding-inline: 40px;
@@ -39,11 +46,85 @@
       align-items: center;
     }
 
+    &__link {
+      position: relative;
+
+      &::before {
+        content: "{";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        color: transparent;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      &::after {
+        content: "}";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        color: transparent;
+        transition: all 0.16s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      &:hover {
+        color: $blue;
+        &::after {
+          transform: translateX(16px);
+          color: $yellow;
+        }
+        &::before {
+          transform: translateX(-16px);
+          color: $yellow;
+        }
+      }
+    }
+
     &__toggle {
       display: flex;
       align-items: center;
       justify-content: center;
       color: $blue;
+      cursor: pointer;
+      position: relative;
+      &--icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    &__table {
+      position: absolute;
+      padding: 8px 0;
+      top: 100%;
+      right: 0;
+      background-color: $white-smoke;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      margin-top: 24px;
+      width: 208px;
+      color: $black;
+
+      &--item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        cursor: pointer;
+        padding: 8px 16px;
+        user-select: none;
+        &-active {
+          color: $blue;
+        }
+
+        &:hover {
+          background-color: $gray;
+        }
+      }
     }
 
     &__icon {

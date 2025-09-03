@@ -1,3 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
 .container {
   padding-inline: 24px;
   background-color: $white;
@@ -5,10 +9,19 @@
 
 .section {
   padding: 64px 0;
+  scroll-margin-top: 112px;
 }
 
 .display-none {
-  display: none;
+  display: none !important;
+}
+
+body.dark-theme {
+  background-color: $bg-dark;
+
+  .container {
+    background-color: $bg-dark;
+  }
 }
 
 @media (min-width: $breakpoint-md) {

@@ -30,7 +30,7 @@
   .about-me {
     &__wrapper {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
     }
 
@@ -46,7 +46,6 @@
       max-width: 352px;
       padding-left: 32px;
       justify-content: flex-end;
-      padding-bottom: 40px;
     }
 
     &__group {
